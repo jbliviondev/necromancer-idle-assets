@@ -88,5 +88,11 @@
       "poolHours": 10,
       "capHours": 4
     }
+  },
+    {
+    "hash": "8e784417fb8acc472b268f4ada92e96d180c28b7aca9f2cbca782ff0d4372c50",
+    "reward": {
+      "poolHours": 10
+    }
   }
 ]
