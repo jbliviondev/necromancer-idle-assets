@@ -94,5 +94,12 @@
     "reward": {
       "poolHours": 10
     }
+  },
+   {
+    "hash": "77a5dcbe58a95c5d68959a240dcda9aec2a9fc04ead4e6ff73efd0c5c1710651",
+    "reward": {
+      "poolHours": 10,
+      "capHours": 2
+    }
   }
 ]
