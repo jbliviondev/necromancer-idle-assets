@@ -11,7 +11,7 @@
       "poolHours": 10,
       "capHours": 4
     },
-    "expires": "2026-12-25T13:23:50.876Z"
+    "expires": "2027-12-25T13:23:50.876Z"
   },
   {
     "hash": "2254f56e009db84d610845af6143eedb9b5e31cf2c5f14b305170c2eb5e5a3d9",
@@ -30,7 +30,7 @@
     "reward": {
       "poolHours": 10
     },
-    "expires": "2026-12-14T11:05:27.550Z"
+    "expires": "2027-12-14T11:05:27.550Z"
   },
   {
     "hash": "d15d6b92f0b9b99d8ab3bf3f9c184dd686106d1db3b7333280ae537823355c1c",
@@ -44,7 +44,7 @@
       "poolHours": 10,
       "capHours": 2
     },
-    "expires": "2026-12-29T12:45:19.000Z"
+    "expires": "2027-12-29T12:45:19.000Z"
   },
     {
     "hash": "f8aae8bfe351da01e66cec900e5a8f931a30e5c311f58bbf894fa2d101aa3da9",
@@ -58,7 +58,7 @@
       "poolHours": 10,
       "capHours": 2
     },
-    "expires": "2026-12-17T23:11:43.240Z"
+    "expires": "2027-12-17T23:11:43.240Z"
   },
     {
     "hash": "cf1b06de73485a8072041f4b734506ac3d9376587ed29909f9cd09d7148bd8f3",
@@ -66,7 +66,7 @@
       "poolHours": 10,
       "capHours": 2
     },
-    "expires": "2027-01-06"
+    "expires": "2028-01-06"
   },
   {
     "hash": "0b26d6ab1b965c1abec32993f86c4169e804c625f66a42172a44758b08c08303",
